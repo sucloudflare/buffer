@@ -58,7 +58,7 @@
             </ul>
         </section>
         <section>
-            <h2>🎥 Vídeos do YouTube (15 Adicionais)</h2>
+            <h2>🎥 Vídeos do YouTube</h2>
             <ul>
                 <li><a href="https://www.youtube.com/watch?v=1S1fMUMNkos">Buffer Overflow Basics - LiveOverflow</a></li>
                 <li><a href="https://www.youtube.com/watch?v=2k8sW5qH2e8">Ghidra Tutorial for Beginners - The Cyber Mentor</a></li>
@@ -101,7 +101,7 @@
         </section>
 
   <section>
-            <h2>📝 Artigos e Blogs Relevantes (30 Adicionais)</h2>
+            <h2>📝 Artigos e Blogs Relevantes </h2>
             <ul>
                 <li><a href="https://www.darkreading.com/attacks-breaches">Dark Reading - Security News</a></li>
                 <li><a href="https://www.schneier.com/blog/">Bruce Schneier Blog - Security Expert</a></li>
@@ -148,7 +148,7 @@
         </section>
 
   <section>
-            <h2>🛠️ Contribuições e Projetos Pessoais (20 Adicionais)</h2>
+            <h2>🛠️ Contribuições e Projetos Pessoais</h2>
             <ul>
                 <li><a href="https://github.com/Gallopsled/pwntools">Pwntools - Exploit Development Framework</a></li>
                 <li><a href="https://github.com/radareorg/radare2">Radare2 - Reverse Engineering Framework</a></li>
